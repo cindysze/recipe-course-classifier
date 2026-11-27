@@ -1,2 +1,1 @@
-# recipe-course-classifier
-DSC 80 final project at UCSD
+# What's on the Menu? Predicting a Recipe's Course from Its Ingredients and Nutrition
